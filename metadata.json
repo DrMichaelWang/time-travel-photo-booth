@@ -1,0 +1,8 @@
+
+{
+  "name": "Time-Travel Photo Booth",
+  "description": "A photo booth app that takes your photo and uses Gemini to insert your face into various historical scenes. You can also edit the generated images with text prompts or analyze any photo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
